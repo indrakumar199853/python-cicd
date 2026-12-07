@@ -3,7 +3,7 @@ app = Flask(__name__)
 @app.route("/")
 def home():
     return """
-    <h1>Welcome to Anand-IT CI/CD Lab</h1>
+    <h1>Welcome to Anand-IT CI/CD Lab - version2</h1>
     <h2>Python Application</h2>
     <p>Deployed using GitHub, Jenkins, Docker Hub and Ansible.</p>
     """
